@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Dia dos Pais</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f0f0f0;
+            color: #333;
+            text-align: center;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2b5876, #4e4376);
+            color: white;
+            padding: 30px 15px;
+        }
+
+        header h1 {
+            font-size: clamp(1.8rem, 5vw, 2.5rem);
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: clamp(1rem, 4vw, 1.2rem);
+            max-width: 600px;
+            margin: auto;
+        }
+
+        section {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .inspiracao {
+            font-size: clamp(1rem, 4vw, 1.2rem);
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            line-height: 1.5;
+        }
+
+        h2 {
+            font-size: clamp(1.3rem, 5vw, 1.8rem);
+            margin-bottom: 15px;
+        }
+
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 10px;
+        }
+
+        .galeria img {
+            width: 100%;
+            height: auto;
+            max-height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .galeria img:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            background: #2b5876;
+            color: white;
+            padding: 15px;
+            margin-top: 30px;
+            font-size: clamp(0.9rem, 3vw, 1rem);
+        }
+
+        
+        @media (max-width: 400px) {
+            .galeria {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Feliz Dia dos Pais, Pai!</h1>
+        <p>Hoje é o dia de celebrar não só o pai incrível que você é, mas também o amigo, o exemplo e o herói da minha vida.</p>
+    </header>
+
+   <section>
+    <div class="inspiracao">
+        <p>Pai, cada passo que eu dou na vida carrega um pouco de tudo que aprendi com você.<br>
+            Sua força, sua honestidade e seu jeito de nunca desistir me inspiram todos os dias.<br>
+            Sempre guardo na minha memória suas histórias e agradeço e me orgulho por ter um pai como você.<br>
+            Você é um exemplo para mim e para qualquer pessoa que escutar de onde você saiu e onde você está agora.<br>
+            Por muitos momentos que não entendia por que você me cobrava tanto, agora eu entendo, e agradeço por passar tanto meu pé em estudos e cursos de linux rors.<br>
+            Sempre me cobro em cada coisa que faço para ser pelo menos 50% do que você é, podem ter 1000 Cristianos Ronaldos pelo mundo e nenhum vai ser melhor que você.<br>
+            Obrigado por tudo pai você é meu ídolo e exemplo, ainda vou ter dar muito orgulho.❤️</p>
+    </div>
+</section>
+
+<section>
+    <div class="galeria">
+        <img src="assets1/1.jpg" alt="Imagem 1 do Dia dos Pais">
+        <img src="assets1/2.jpg" alt="Imagem 2 do Dia dos Pais">
+        <img src="assets1/3.jpg" alt="Imagem 3 do Dia dos Pais">
+    </div>
+</section>
+    <footer>
+        <p>Feito com ❤️ por Nicolas</p>
+    </footer>
+
+</body>
+</html>
